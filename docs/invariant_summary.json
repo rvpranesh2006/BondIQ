@@ -5,8 +5,8 @@
   "failed": 0,
   "skipped": 0,
   "total": 13,
-  "duration_sec": 3.161,
-  "executed_at_utc": "2026-12-05T05:44:41Z",
+  "duration_sec": 2.689,
+  "executed_at_utc": "2026-12-05T06:05:09Z",
   "command": "python -m pytest tests/invariants -v --tb=short",
-  "output_excerpt": "============================= test session starts =============================\nplatform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0\nrootdir: <workspace>\nconfigfile: pyproject.toml\nplugins: anyio-4.16.0, hypothesis-6.170.28\ncollected 13 items\n\ntests\\invariants\\test_financial_invariants.py .............              [100%]\n\n============================= 13 passed in 2.55s ==============================\n"
+  "output_excerpt": "============================= test session starts =============================\nplatform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0\nrootdir: <workspace>\nconfigfile: pyproject.toml\nplugins: anyio-4.16.0, hypothesis-6.170.28\ncollected 13 items\n\ntests\\invariants\\test_financial_invariants.py .............              [100%]\n\n============================= 13 passed in 2.08s ==============================\n"
 }

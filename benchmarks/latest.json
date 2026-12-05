@@ -11,40 +11,40 @@
     "python_version": "3.12.10",
     "numpy_version": "2.5.5",
     "fastapi_version": "0.165.1",
-    "measured_at_utc": "2026-12-05T04:35:49Z"
+    "measured_at_utc": "2026-12-05T06:02:14Z"
   },
   "single_decimal": {
     "scope": "Authoritative per-bond Decimal DCF pricing (price_bond)",
-    "bonds_per_sec": 3765.33,
-    "total_elapsed_sec": 0.2656,
-    "avg_latency_ms": 0.2649,
-    "p50_latency_ms": 0.2082,
-    "p95_latency_ms": 0.6152,
-    "p99_latency_ms": 0.9119
+    "bonds_per_sec": 2568.09,
+    "total_elapsed_sec": 0.3894,
+    "avg_latency_ms": 0.3883,
+    "p50_latency_ms": 0.2896,
+    "p95_latency_ms": 0.9756,
+    "p99_latency_ms": 1.6571
   },
   "batch_decimal": {
     "scope": "Authoritative batch Decimal pricing + duration/convexity/yield-elasticity",
-    "bonds_per_sec": 916.28,
-    "total_elapsed_sec": 1.0914,
-    "per_bond_avg_ms": 1.0914
+    "bonds_per_sec": 887.26,
+    "total_elapsed_sec": 1.1271,
+    "per_bond_avg_ms": 1.1271
   },
   "batch_numpy_vectorized": {
     "scope": "End-to-end batch validate + schedule + float64 DCF + quantize (no HTTP)",
-    "bonds_per_sec": 5554.31,
-    "total_batch_avg_ms": 180.0404,
-    "batch_p50_latency_ms": 177.5279,
-    "batch_p95_latency_ms": 194.1799,
-    "batch_p99_latency_ms": 197.5056,
-    "per_bond_amortized_ms": 0.18004
+    "bonds_per_sec": 5165.35,
+    "total_batch_avg_ms": 193.5976,
+    "batch_p50_latency_ms": 181.86,
+    "batch_p95_latency_ms": 252.2719,
+    "batch_p99_latency_ms": 293.1921,
+    "per_bond_amortized_ms": 0.193598
   },
   "numpy_matrix_kernel": {
     "scope": "Pre-built float64 array kernel only (excludes validation, schedule build, HTTP)",
-    "bonds_per_sec": 1248657.69,
-    "total_batch_avg_ms": 0.8009,
-    "batch_p50_latency_ms": 0.7528,
-    "batch_p95_latency_ms": 0.9801,
-    "batch_p99_latency_ms": 1.177,
-    "per_bond_amortized_ms": 0.000801
+    "bonds_per_sec": 1223760.53,
+    "total_batch_avg_ms": 0.8172,
+    "batch_p50_latency_ms": 0.7112,
+    "batch_p95_latency_ms": 1.4575,
+    "batch_p99_latency_ms": 2.06,
+    "per_bond_amortized_ms": 0.000817
   },
   "parity_check": {
     "max_clean_price_diff": "0.00",

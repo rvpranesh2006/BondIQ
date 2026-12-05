@@ -5,7 +5,7 @@
   "failed": 0,
   "skipped": 1,
   "total": 85,
-  "duration_sec": 12.94,
-  "executed_at_utc": "2026-12-05T05:44:15Z",
+  "duration_sec": 18.146,
+  "executed_at_utc": "2026-12-05T06:04:51Z",
   "command": "python -m pytest -v"
 }
