@@ -6,7 +6,7 @@
 - **Candidate Name:** R V PRANESH
 - **Institution & Roll Identifier:** MADRAS INSTITUTE OF TECHNOLOGY | 2023503309
 - **GitHub Repository Link:** https://github.com/rvpranesh2006/BondIQ
-- **Target Commit SHA:** Refer to the final commit SHA submitted separately.
+- **Target Commit SHA:** 485a1efe6c1a209887b96bf75dab0806ac06dc2c
 
 ## 1. Problem Definition
 
