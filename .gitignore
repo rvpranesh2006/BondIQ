@@ -1,0 +1,46 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+
+# Local SQLite database & exports
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*_export.csv
+*_pricing_breakdown.csv
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Frontend build & dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Logs & temporary artifacts
+*.log
+*.png
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.avi
+tmp/
+temp/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

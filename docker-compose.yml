@@ -1,0 +1,21 @@
+services:
+  bondiq:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: bondiq-platform
+    ports:
+      - "8000:8000"
+    environment:
+      - BONDIQ_ENV=production
+      - BONDIQ_DATABASE_PATH=/app/data_store/bondiq.db
+      - BONDIQ_SEED_DEMO_ON_STARTUP=true
+      - BONDIQ_CORS_ORIGINS=http://localhost:8000,http://127.0.0.1:8000
+      - BONDIQ_MAX_CSV_BYTES=5242880
+      - BONDIQ_LOG_LEVEL=INFO
+    volumes:
+      - bondiq_sqlite:/app/data_store
+    restart: unless-stopped
+
+volumes:
+  bondiq_sqlite:

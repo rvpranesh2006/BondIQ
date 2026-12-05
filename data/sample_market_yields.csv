@@ -1,0 +1,18 @@
+instrument_id,observation_date,market_yield_pct,currency,source_name,source_type,observation_type,observation_timestamp,tenor_years,notes
+BIQ-WORKED-2031,2026-12-01,10.0000,INR,BondIQ Synthetic Sample Dataset,synthetic_demo,instrument_yield,2026-12-01T16:30:00+05:30,5.0,Synthetic demo yield matching worked example
+BIQ-CORP-2030,2026-12-01,7.2500,INR,BondIQ Synthetic Sample Dataset,synthetic_demo,instrument_yield,2026-12-01T16:30:00+05:30,4.0,Synthetic demo corporate yield
+BIQ-INFRA-2033,2026-12-01,7.8500,INR,BondIQ Synthetic Sample Dataset,synthetic_demo,instrument_yield,2026-12-01T16:30:00+05:30,6.5,Synthetic demo infrastructure yield
+BIQ-FIN-2029,2026-12-01,5.5000,USD,BondIQ Synthetic Sample Dataset,synthetic_demo,instrument_yield,2026-12-01T16:30:00+05:30,3.0,Synthetic demo USD par benchmark
+BIQ-MOB-2028,2026-12-01,7.9000,INR,BondIQ Synthetic Sample Dataset,synthetic_demo,instrument_yield,2026-12-01T16:30:00+05:30,1.5,Synthetic demo quarterly yield
+BIQ-RETAIL-2028,2026-12-01,7.6000,USD,BondIQ Synthetic Sample Dataset,synthetic_demo,instrument_yield,2026-12-01T16:30:00+05:30,2.5,Synthetic demo USD monthly yield
+BIQ-ZERO-2031,2026-12-01,7.4000,INR,BondIQ Synthetic Sample Dataset,synthetic_demo,instrument_yield,2026-12-01T16:30:00+05:30,4.5,Synthetic demo zero-coupon yield
+SYNTH-INR-01Y,2026-12-01,6.6500,INR,BondIQ Synthetic Sample Curve,synthetic_demo,curve_pillar,2026-12-01T16:30:00+05:30,1.0,Synthetic demo 1Y INR curve pillar (not official FBIL)
+SYNTH-INR-02Y,2026-12-01,6.8200,INR,BondIQ Synthetic Sample Curve,synthetic_demo,curve_pillar,2026-12-01T16:30:00+05:30,2.0,Synthetic demo 2Y INR curve pillar (not official FBIL)
+SYNTH-INR-03Y,2026-12-01,6.9600,INR,BondIQ Synthetic Sample Curve,synthetic_demo,curve_pillar,2026-12-01T16:30:00+05:30,3.0,Synthetic demo 3Y INR curve pillar (not official FBIL)
+SYNTH-INR-05Y,2026-12-01,7.1400,INR,BondIQ Synthetic Sample Curve,synthetic_demo,curve_pillar,2026-12-01T16:30:00+05:30,5.0,Synthetic demo 5Y INR curve pillar (not official FBIL)
+SYNTH-INR-07Y,2026-12-01,7.2600,INR,BondIQ Synthetic Sample Curve,synthetic_demo,curve_pillar,2026-12-01T16:30:00+05:30,7.0,Synthetic demo 7Y INR curve pillar (not official FBIL)
+SYNTH-INR-10Y,2026-12-01,7.3800,INR,BondIQ Synthetic Sample Curve,synthetic_demo,curve_pillar,2026-12-01T16:30:00+05:30,10.0,Synthetic demo 10Y INR curve pillar (not official FBIL)
+SYNTH-USD-01Y,2026-12-01,4.3500,USD,BondIQ Synthetic USD Curve,synthetic_demo,curve_pillar,2026-12-01T16:30:00+05:30,1.0,Synthetic demo 1Y USD curve pillar
+SYNTH-USD-02Y,2026-12-01,4.2800,USD,BondIQ Synthetic USD Curve,synthetic_demo,curve_pillar,2026-12-01T16:30:00+05:30,2.0,Synthetic demo 2Y USD curve pillar
+SYNTH-USD-05Y,2026-12-01,4.4200,USD,BondIQ Synthetic USD Curve,synthetic_demo,curve_pillar,2026-12-01T16:30:00+05:30,5.0,Synthetic demo 5Y USD curve pillar
+SYNTH-USD-10Y,2026-12-01,4.6100,USD,BondIQ Synthetic USD Curve,synthetic_demo,curve_pillar,2026-12-01T16:30:00+05:30,10.0,Synthetic demo 10Y USD curve pillar

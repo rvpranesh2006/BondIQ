@@ -1,0 +1,5 @@
+# Development & verification-only dependencies (exact pinned versions)
+# QuantLib is used solely by tests/unit/test_quantlib_crosscheck.py as an independent external oracle.
+# Note: On Windows hosts with Application Control blocking unsigned .pyd binaries, run this check inside Linux/Docker/WSL.
+-r requirements.txt
+QuantLib==1.44

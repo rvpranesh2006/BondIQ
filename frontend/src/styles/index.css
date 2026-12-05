@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #f7f5f0;
+  --bg-surface: #ffffff;
+  --bg-inset: #f1eee6;
+  --ink-primary: #171a19;
+  --ink-secondary: #49524e;
+  --ink-muted: #6f7773;
+  --border-subtle: #e2dfd7;
+  --border-strong: #cfc9bc;
+  --accent-primary: #1d5a47;
+  --accent-hover: #154536;
+  --accent-tint: #eaf2ee;
+  --accent-border: #b8d3c8;
+  --danger-ink: #9f3524;
+  --danger-tint: #faedea;
+  --danger-border: #e5bfb8;
+  --amber-ink: #865913;
+  --amber-tint: #fbf4e4;
+  --amber-border: #e3cfa0;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: "IBM Plex Sans", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-mono-code {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom restrained range slider */
+input[type="range"].bondiq-slider {
+  accent-color: #1d5a47;
+}

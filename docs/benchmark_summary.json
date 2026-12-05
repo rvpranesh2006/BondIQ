@@ -1,0 +1,46 @@
+{
+  "environment": {
+    "os": "Windows 11 (AMD64)",
+    "processor": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+    "cpu_count": 12,
+    "python_version": "3.12.10",
+    "dependencies": {
+      "fastapi": "0.165.1",
+      "pydantic": "2.14.4",
+      "numpy": "2.5.5",
+      "hypothesis": "6.170.28"
+    },
+    "random_seed": 42,
+    "warmup_calls": 25,
+    "measured_at_utc": "2026-12-05T04:35:50Z"
+  },
+  "workloads": [
+    {
+      "sample_size": 100,
+      "total_elapsed_sec": 0.0459,
+      "throughput_calc_per_sec": 2180.36,
+      "avg_latency_ms": 0.4569,
+      "p50_latency_ms": 0.3756,
+      "p95_latency_ms": 1.1185,
+      "p99_latency_ms": 1.8556
+    },
+    {
+      "sample_size": 1000,
+      "total_elapsed_sec": 0.4807,
+      "throughput_calc_per_sec": 2080.35,
+      "avg_latency_ms": 0.4788,
+      "p50_latency_ms": 0.3171,
+      "p95_latency_ms": 1.4223,
+      "p99_latency_ms": 2.3934
+    },
+    {
+      "sample_size": 10000,
+      "total_elapsed_sec": 3.0902,
+      "throughput_calc_per_sec": 3236.0,
+      "avg_latency_ms": 0.3081,
+      "p50_latency_ms": 0.2407,
+      "p95_latency_ms": 0.7274,
+      "p99_latency_ms": 1.0804
+    }
+  ]
+}
